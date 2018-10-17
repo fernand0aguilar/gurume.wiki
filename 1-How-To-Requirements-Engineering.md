@@ -2,7 +2,7 @@
 
 ## Module 00 - Brainstorming
 * Start with why?
-* Vision - What is the system?
+* Vision - What is the system / problem we are solving?
 * Which characteristics are Stronger?
 
 ## Module 01 - Conceptualization
