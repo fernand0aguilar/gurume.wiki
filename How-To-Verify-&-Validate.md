@@ -1,0 +1,3 @@
+# Verification and Validation: 
+
+They are intended to show that the system conforms to the specification and that it meets the expectations of customers and users. Validation aims to ensure that the program is doing what it has defined in its specification. The verification is to verify that the program is correct, that is to say, it does not have execution errors. The tests are for correction, performance, and reliability, guaranteeing the quality of the software.
