@@ -1,4 +1,4 @@
-# Implementation
+# Implementation:
 Involves the activities of coding, compilation, integration and testing. 
 
 The coding aims to translate the design into a program, using appropriate languages and tools. 
